@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Петушиный тэг VR</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e1424">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="card"><h1>🐓 Петушиный тэг</h1>
+<p>Отталкивайся руками от земли, стен и платформ — и лети. Поймай всех петухов за 90 секунд, коснувшись их рукой.</p>
+<p id="msg"></p><button id="go" hidden>Войти в VR</button> <button id="flatbtn">Играть на экране</button><p style="font-size:13px;opacity:.8">Телефон: левая половина экрана — ходьба, правая — взгляд, кнопка — прыжок. ПК: WASD, мышь, пробел. Друзья заходят по той же ссылке: вы видите друг друга и играете в догонялки, красный петух — вод.</p></div>
+<button id="jump" hidden>⤒</button>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="js/net.js"></script>
+<script src="js/game.js"></script>
+</body></html>
