@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
-<title>Петушиный тэг VR</title>
+<title>Петушиный киллер VR</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e1424">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="style.css"></head><body>
-<div id="card"><h1>🐓 Петушиный тэг</h1>
-<p>Отталкивайся руками от земли, стен и платформ — и лети. Поймай всех петухов за 90 секунд, коснувшись их рукой.</p>
-<p id="msg"></p><button id="go" hidden>Войти в VR</button> <button id="flatbtn">Играть на экране</button><p style="font-size:13px;opacity:.8">Телефон: левая половина экрана — ходьба, правая — взгляд, кнопка — прыжок. ПК: WASD, мышь, пробел. Друзья заходят по той же ссылке: вы видите друг друга и играете в догонялки, красный петух — вод.</p></div>
-<button id="jump" hidden>⤒</button>
+<div id="card"><h1>🐓 Петушиный киллер</h1>
+<p>Гнилые петухи-киллеры охотятся на тебя. Бей их рукой, выкалывай глаза (слепой не видит тебя) и копи очки: чем страшнее враг, тем дороже. Двигаешься только отталкиваясь от пола и стен.</p>
+<select id="locsel"></select>
+<p id="msg"></p><button id="go" hidden>Войти в VR</button> <button id="flatbtn">Играть на экране</button>
+<p style="font-size:13px;opacity:.85">Quest 3S: отталкивайся руками от пола, хват (боковая кнопка) — схватить конечность врага и потянуть, чтобы оторвать; A/X — локация. Телефон: пальцами внизу как руками, тап по врагу — удар или оторвать. ПК: то же мышью, R — локация. Подробнее — кнопка «?» в игре.</p></div>
+<div id="help" hidden><div style="left:0;right:0;top:0;height:38%">Взгляд: води пальцем. Тап по врагу — удар, по голове — выколоть глаз</div><div style="left:0;width:50%;top:38%;bottom:0">Левая рука: потяни палец НА СЕБЯ и отпусти — оттолкнёшься</div><div style="right:0;width:50%;top:38%;bottom:0">Правая рука: то же самое</div></div>
+<button id="helpb" hidden>?</button><div id="helpP" hidden><h3>Quest 3S</h3><p>Двигайся, отталкиваясь руками от пола и стен. Хват (боковая кнопка) — схвати лапу или руку врага и потяни: оторвёшь. Отпусти хват — бросок. Удар — быстрый взмах, коснись глаза — выколешь. A/X — локация, B/Y — панель подсказок.</p><h3>Телефон / планшет</h3><p>Верхняя треть — взгляд. Внизу левая и правая половины — две руки: потяни палец на себя и отпусти. Тап по врагу — удар, по голове — глаз, по лапе или руке — оторвать. Кнопка ⟳ — локация.</p><h3>ПК</h3><p>Мышью так же: зажми кнопку внизу, потяни на себя, отпусти. Клик по врагу — удар, по голове — глаз, по конечности — оторвать. R — локация, H — эта справка.</p><button id="helpx">Закрыть</button></div>
+<button id="locb" hidden>⟳ Локация</button>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script src="js/net.js"></script>
